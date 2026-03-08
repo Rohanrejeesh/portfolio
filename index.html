@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohan P R | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:black;
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+position:relative;
+}
+
+.hero-text h1{
+font-size:70px;
+letter-spacing:6px;
+font-weight:300;
+}
+
+.hero-text p{
+color:#aaa;
+margin-top:10px;
+letter-spacing:3px;
+}
+
+.dots{
+margin-top:20px;
+}
+
+.dots span{
+height:8px;
+width:8px;
+background:red;
+display:inline-block;
+border-radius:50%;
+margin-right:8px;
+}
+
+/* DESIGN ELEMENT */
+
+.circle{
+width:260px;
+height:260px;
+border:30px solid red;
+border-radius:50%;
+position:absolute;
+right:-90px;
+bottom:-90px;
+}
+
+/* ABOUT */
+
+.about{
+padding:100px 80px;
+background:#111;
+}
+
+.about h2{
+color:red;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:600px;
+line-height:1.6;
+color:#ccc;
+}
+
+/* SKILLS */
+
+.skills{
+padding:100px 80px;
+}
+
+.skills h2{
+color:red;
+margin-bottom:30px;
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.bar{
+height:8px;
+background:#222;
+border-radius:10px;
+}
+
+.progress{
+height:8px;
+background:red;
+border-radius:10px;
+}
+
+.p1{width:85%;}
+.p2{width:75%;}
+.p3{width:65%;}
+
+/* PROJECTS */
+
+.projects{
+padding:100px 80px;
+background:#111;
+}
+
+.projects h2{
+color:red;
+margin-bottom:30px;
+}
+
+.project-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1b1b1b;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* CONTACT */
+
+.contact{
+padding:100px 80px;
+text-align:center;
+}
+
+.contact h2{
+color:red;
+margin-bottom:20px;
+}
+
+.contact a{
+color:red;
+text-decoration:none;
+}
+
+.contact a:hover{
+text-decoration:underline;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>ROHAN P R</h1>
+
+<p>ELECTRONICS ENGINEERING STUDENT</p>
+
+<div class="dots">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</div>
+
+<div class="circle"></div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a Diploma Electronics Engineering student passionate about electronics,
+analog circuit design, PCB simulation and embedded systems. I enjoy building
+innovative electronic projects and learning new technologies.
+</p>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="skills">
+
+<h2>Skills</h2>
+
+<div class="skill">
+<p>Analog Electronics</p>
+<div class="bar"><div class="progress p1"></div></div>
+</div>
+
+<div class="skill">
+<p>PCB Design</p>
+<div class="bar"><div class="progress p2"></div></div>
+</div>
+
+<div class="skill">
+<p>8051 Programming</p>
+<div class="bar"><div class="progress p3"></div></div>
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+<h3>Battery Health Analyzer</h3>
+<p>Analog battery monitoring system.</p>
+</div>
+
+<div class="card">
+<h3>Temperature Monitor</h3>
+<p>Low cost temperature monitoring circuit.</p>
+</div>
+
+<div class="card">
+<h3>Digital Dice</h3>
+<p>Electronic dice using digital logic circuits.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<h2>Contact</h2>
+
+<p>
+📧 Email :
+<a href="mailto:rohanrohanrejeeshpr@gmail.com">
+rohanrohanrejeeshpr@gmail.com
+</a>
+</p>
+
+<p>
+💻 GitHub :
+<a href="https://github.com/Rohanrejeesh" target="_blank">
+github.com/Rohanrejeesh
+</a>
+</p>
+
+</section>
+
+
+<footer>
+
+© 2026 Rohan P R Portfolio
+
+</footer>
+
+
+</body>
+</html>
